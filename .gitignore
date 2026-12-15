@@ -1,0 +1,4 @@
+*.pyc
+__pycache__/
+*.tar.gz
+deploy-summary.txt
